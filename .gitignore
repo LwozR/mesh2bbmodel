@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+# Blender
+*.blend
+*.blend1
+*.blend@
+
+# generated output
+*.bbmodel
+*_report.json
+out/
+previews/
+tests/_out/

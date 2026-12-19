@@ -1,0 +1,55 @@
+{
+  "_comment": "Example config for examples/make_example_scene.py. Keys starting with '_' are ignored.",
+  "model_name": "example_column",
+  "triangle_budget": 9000,
+  "max_atlas_size": 2048,
+  "max_textures": 2,
+  "max_bones": 32,
+  "bake_samples": 16,
+  "ground_cull": true,
+  "emissive_suffix": "_glow",
+  "defaults": {
+    "mode": "voxel",
+    "texture": "main"
+  },
+  "objects": {
+    "Ground": { "mode": "skip" },
+    "Column": {
+      "static": true,
+      "voxel_px": 1.0,
+      "texel_density": 32,
+      "coarsen_priority": 1
+    },
+    "Bust": {
+      "voxel_px": 0.5,
+      "texel_density": 64,
+      "texture": "detail",
+      "bake_target": "vertex",
+      "cavity": [[2, 0.45], [6, 0.3]],
+      "sharpen": 0.6,
+      "despeckle": true,
+      "coarsen_priority": 2
+    },
+    "Ring": {
+      "mode": "ring",
+      "ring_segments": 32,
+      "texel_density": 64,
+      "texture": "detail"
+    },
+    "Ring_glow": {
+      "mode": "boxes",
+      "texel_density": 64,
+      "texture": "detail"
+    },
+    "Branch": {
+      "voxel_px": 0.5,
+      "texel_density": 64,
+      "texture": "detail"
+    },
+    "Leaves": {
+      "_comment": "mode 'card' comes from the object's m2b_mode custom property",
+      "texel_density": 128,
+      "texture": "detail"
+    }
+  }
+}
